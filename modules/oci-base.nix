@@ -92,10 +92,8 @@ in
       rsync
     ];
 
-    # Use systemd-based initrd (faster, supports luks/dm-crypt etc)
-    boot.initrd.systemd.enable = true;
     documentation.enable = false;
 
-    system.stateVersion = lib.mkDefault "26.05";
+    system.stateVersion = lib.mkDefault "26.11";
   };
 }
